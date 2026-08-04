@@ -1,0 +1,30 @@
+/* ===== 默认：浅色模式 ===== */
+:root {
+    --bg-color: #f5f5f5;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --heading-color: #2c3e50;
+    --primary: #3498db;
+    --nav-bg: #2c3e50;
+    --nav-text: #ffffff;
+}
+
+/* ===== 暗色模式（覆盖变量） ===== */
+body.dark-mode {
+    --bg-color: #1a1a1a;
+    --card-bg: #2d2d2d;
+    --text-color: #e0e0e0;
+    --heading-color: #ffffff;
+    --primary: #bb86fc;
+    --nav-bg: #121212;
+    --nav-text: #e0e0e0;
+}
+.pagefoot{
+	position:fixed;
+	bottom:0px;
+	left:0;
+	width:100%;
+	padding:15px 0;
+	font-size:15px;
+	color:black;
+}
